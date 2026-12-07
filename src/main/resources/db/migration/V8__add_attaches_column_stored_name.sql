@@ -1,0 +1,2 @@
+ALTER TABLE attaches
+ADD COLUMN stored_name VARCHAR(255);

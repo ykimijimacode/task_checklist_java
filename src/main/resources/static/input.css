@@ -1,0 +1,8 @@
+@layer theme, base, components, utilities;
+
+@import "tailwindcss";
+
+@source "../../../main/webapp";
+
+@import "./css/common.css" layer(base);
+@import "./css/app.css" layer(components);
